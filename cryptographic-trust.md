@@ -13,6 +13,8 @@ Verifiable credentials verification is based on the cryptographic trust based on
 
 ## Notes
 * This allows us to accept cryptographic operations that are inherent to SSI and verifiable credentials such as digital signing actions, key verification, key rotation, and data encryption. 
+* This term is included in the [ToIP Trust Assurance Companion Guide](https://trustoverip.org/wp-content/uploads/2021/10/ToIP-Trust-Assurance-Companion-Guide-ToIP-Approved-V1.pdf).
+
 
 ## Tags
 
