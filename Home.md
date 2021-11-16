@@ -1,4 +1,4 @@
-Welcome to the ToIP Governance Stack Working Group (GSWG) [terms wiki](https://github.com/trustoverip/ctwg/wiki/terms-wiki). The [scope](https://github.com/trustoverip/ctwg/wiki/scope) of this wiki are specialized [terms](https://github.com/trustoverip/ctwg/wiki/term) whose meaning is [defined](https://github.com/trustoverip/ctwg/wiki/definition) by the GSWG for use in the specific context of ToIP governance.
+Welcome to the ToIP Governance Stack Working Group (GSWG) [terms wiki](https://github.com/trustoverip/ctwg/wiki/terms-wiki). The [scope](https://github.com/trustoverip/ctwg/wiki/scope) of this wiki is specialized [terms](https://github.com/trustoverip/ctwg/wiki/term) that have a specific meaning [defined](https://github.com/trustoverip/ctwg/wiki/definition) by the GSWG for use in the context of ToIP governance.
 
 The tag for this terms wiki is: **#gswg**
 
