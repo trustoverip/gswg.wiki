@@ -9,6 +9,8 @@ Verifiable credentials verification is based on the cryptographic trust based on
 * [inherent trust](inherent-trust)
 * [acquired trust](acquired-trust)
 * [referential trust](referential-trust)
+* [cryptographic trust](cryptographic-trust)
+
 
 
 ## Notes
