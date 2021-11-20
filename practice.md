@@ -2,7 +2,7 @@
 A specified activity that an [actor](actor) must perform as part of a [process](process).
 
 ## Examples
-* TBD
+* Within a process of issuing a verifiable credential, a [governed party](governed-party/toip) has developed a standard practice of receiving credential requests.
 
 ## See Also
 * [requirement](requirement)
