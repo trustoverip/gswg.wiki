@@ -8,6 +8,8 @@ Trust that stems from our acceptance of the innate laws of nature and establishe
 ## See Also
 
 * [acquired trust](acquired-trust)
+* [cryptographic trust](cryptographic-trust)
+* [referential trust](referential-trust) 
 
 
 ## Notes
