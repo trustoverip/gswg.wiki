@@ -1,5 +1,5 @@
 ## Definition
-In the context of a [governance framework](https://github.com/trustoverip/toip/wiki/governance-framework) (GF), a requirement states a condition that an [actor](https://github.com/trustoverip/toip/wiki/actor) (human or machine) must meet in order to be in conformance. This condition may be stated as either a [policy](policy) (a [human-auditable requirement](human-auditable-requirement)) or a [rule](rule) (a [machine-testable requirement](machine-testable-requirement)).
+In the context of a [governance framework](https://github.com/trustoverip/toip/wiki/governance-framework) (GF), a requirement states a condition that an [actor](https://github.com/trustoverip/toip/wiki/actor) (human or machine) must meet in order to be in conformance. This condition may be stated as either a [policy](policy) (a [human-auditable requirement](human-auditable-requirement)) or a [rule](rule) (a [machine-testable requirement](machine-testable-requirement)). A requirement may be either a [mandatory](mandatory), a [recommendation](recommendation), or an [option](option).
 
 ## Notes
 All requirements in a GF compliant with the [ToIP Governance Metamodel](https://wiki.trustoverip.org/display/HOME/ToIP+Governance+Metamodel+Specification):
