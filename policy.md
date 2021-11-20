@@ -8,6 +8,7 @@ A [human-auditable requirement](human-auditable-requirement) that specifies some
 
 ## See Also
 * [requirement](requirement)
+* [rule](rule)
 * [process](process)
 * [practice](practice)
 
