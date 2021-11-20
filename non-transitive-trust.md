@@ -2,7 +2,7 @@
 The trust conveyed within the boundaries of an ecosystem. 
 
 ## Examples
-* The trust conveyed by an issuer conforming to a governance framework to the governing authority which issued the governance framework is non-transitive trust. 
+* non-transitive trust is the trust conveyed by an issuer conforming to a governance framework within the boundaries of the governing authority and its members and stakeholders. 
 
 
 ## See Also
