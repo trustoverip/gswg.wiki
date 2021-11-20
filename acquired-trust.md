@@ -7,6 +7,8 @@ Trust gained through direct experience.
 ## See Also
 
 * [inherent trust](inherent-trust)
+* [cryptographic trust](cryptographic-trust)
+* [referential trust](referential-trust) 
 
 
 ## Notes
