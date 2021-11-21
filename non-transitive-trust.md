@@ -5,9 +5,9 @@ The trust conveyed within the boundaries of an ecosystem.
 * Non-transitive trust is the trust conveyed by an issuer conforming to a governance framework within the boundaries of the governing authority and its members and stakeholders.
 
 ## See Also
-
+* [transitive trust](transitive-trust)
 * [inherent trust](inherent-trust)
-* [acquired trust](aquired-trust)
+* [acquired trust](acquired-trust)
 * [cryptographic trust](cryptographic-trust)
 
 ## Notes
